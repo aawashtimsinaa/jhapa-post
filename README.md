@@ -1,4 +1,4 @@
-# The Jhapa Post
+# The Jhapa News
 
 Website: https://aawashtimsinaa.github.io/jhapa-post/
 

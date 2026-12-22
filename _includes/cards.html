@@ -1,0 +1,4 @@
+<div class="grid">
+{% for p in include.posts %}<a class="card" href="{{ p.url | relative_url }}">{% if p.image %}<img src="{{ '/images/' | append: p.image | relative_url }}" alt="">{% endif %}<small>{{ p.category }} · {{ p.date | date: "%b %-d, %Y" }}</small><h2>{{ p.title | escape }}</h2></a>
+{% else %}<p>No news yet.</p>
+{% endfor %}</div>

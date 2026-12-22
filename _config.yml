@@ -1,0 +1,10 @@
+title: The Jhapa Post
+url: https://aawashtimsinaa.github.io
+baseurl: /jhapa-post
+timezone: Asia/Kathmandu
+permalink: /news/:year/:month/:day/:title/
+categories_list: [Jhapa, Koshi, National, Politics, Sports, Business, Entertainment, World]
+exclude: [README.md]
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}

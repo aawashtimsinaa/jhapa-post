@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<article><small>{{ page.category }} · {{ page.date | date: "%b %-d, %Y" }}</small>
+<h1>{{ page.title | escape }}</h1>
+{% if page.image %}<img src="{{ '/images/' | append: page.image | relative_url }}" alt="">{% endif %}
+{{ content }}
+</article>

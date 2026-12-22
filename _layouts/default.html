@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ne">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page.title %}{{ page.title | escape }} - {% endif %}{{ site.title }}</title>
+<link rel="stylesheet" href="{{ '/style.css' | relative_url }}">
+</head>
+<body>
+<header><a class="logo" href="{{ '/' | relative_url }}">{{ site.title }}</a></header>
+<nav><a href="{{ '/' | relative_url }}">Home</a>{% for c in site.categories_list %}<a href="{{ '/category/' | append: c | downcase | append: '/' | relative_url }}">{{ c }}</a>{% endfor %}</nav>
+<main>{{ content }}</main>
+<footer>&copy; {{ site.time | date: "%Y" }} {{ site.title }}</footer>
+</body>
+</html>
